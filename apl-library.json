@@ -1,0 +1,20 @@
+{
+  "name": "docling_ibm_models",
+  "package": "docling-ibm-models",
+  "version": "1.0.0",
+  "title": "مكتبة docling_ibm_models — مكتبة docling_ibm_models للغة APL للغة APL",
+  "description": "مكتبة docling_ibm_models للغة APL. كلمات عربية للغة APL تلف حزمة docling_ibm_models.",
+  "entry": "docling_ibm_models_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "docling-ibm-models"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "docling_ibm_models"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-docling_ibm_models"
+}
