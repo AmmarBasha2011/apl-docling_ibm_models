@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة docling_ibm_models للغة APL
 
 مكتبة docling_ibm_models للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `docling_ibm_models`.
